@@ -16,13 +16,13 @@ namespace SAOC_Read_CSV.Services
             _connectionString = connectionString;
         }
 
-        // Ejecuta INSERT/UPDATE/DELETE con parámetros para seguridad y rendimiento.
+        
         public int ExecuteNonQuery(string sql, List<SqlParameter> parameters = null)
         {
             using (var connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
-                // Inicia una transacción para asegurar atomicidad y mejorar la performance en lote.
+                
                 using (var transaction = connection.BeginTransaction())
                 using (var command = new SqlCommand(sql, connection, transaction))
                 {

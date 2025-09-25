@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nGyRoAk+O5M=",
+  "dgSpecHash": "djGzwnXYfss=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\RepositorioGitHub\\SAOC---Sistema-de-An-lisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\SAOC_Read_CSV.csproj",
+  "projectFilePath": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\SAOC_Read_CSV.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Jeremy Santiago\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Jeremy Santiago\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

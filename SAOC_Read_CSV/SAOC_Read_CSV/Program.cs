@@ -2,8 +2,7 @@
 using System;
 using System.IO;
 
-// Agrega los using necesarios si los modelos y servicios están en diferentes carpetas
-// Agrega los using necesarios si los modelos y servicios están en diferentes carpetas
+
 
 namespace SAOC_Read_CSV
 {
@@ -12,7 +11,7 @@ namespace SAOC_Read_CSV
         // **Configuración de la Conexión a la Base de Datos**
         private const string ConnectionString = "Server=localhost;Database=SAOC;Trusted_Connection=True;TrustServerCertificate=True;";
 
-        // **Ruta base de los archivos CSV** (Asumiendo que están en una subcarpeta 'Data')
+        // **Ruta base de los archivos CSV** 
         private const string BasePath = @"C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Proceso de ETL Lectura y procesamiento de archivo CSV\\CSVs";
 
         public static void Main(string[] args)

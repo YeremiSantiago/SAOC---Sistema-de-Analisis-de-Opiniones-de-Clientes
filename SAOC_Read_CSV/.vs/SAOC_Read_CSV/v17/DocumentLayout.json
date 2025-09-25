@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\surveydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\surveydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\webreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\webreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\socialcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\socialcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\loadmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\loadmetrics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\fuentedatosrawdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\fuentedatosrawdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\models\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\models\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\services\\sqlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\services\\sqlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\services\\idconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\services\\idconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|c:\\users\\jeremy santiago\\documents\\itla\\5to cuatrimestre\\electiva i\\codigo fuente\\saoc---sistema-de-analisis-de-opiniones-de-clientes\\saoc_read_csv\\saoc_read_csv\\services\\etlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CCDA1BC-14DC-42D2-BDDF-62A4BA915FF1}|SAOC_Read_CSV\\SAOC_Read_CSV.csproj|solutionrelative:saoc_read_csv\\services\\etlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 191,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SurveyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\SurveyDto.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\SurveyDto.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\SurveyDto.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\SurveyDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:10.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\WebReviewDto.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\WebReviewDto.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\WebReviewDto.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\WebReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:09.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SocialCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\SocialCommentDto.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\SocialCommentDto.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\SocialCommentDto.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\SocialCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:09.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\ProductDto.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\ProductDto.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:08.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoadMetrics.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\LoadMetrics.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\LoadMetrics.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\LoadMetrics.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\LoadMetrics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:08.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FuenteDatosRawDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\FuenteDatosRawDto.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\FuenteDatosRawDto.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\FuenteDatosRawDto.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\FuenteDatosRawDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:07.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\ClientDto.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Models\\ClientDto.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Models\\ClientDto.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Models\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:28:06.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SqlRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Services\\SqlRepository.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Services\\SqlRepository.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Services\\SqlRepository.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Services\\SqlRepository.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwBgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:27:40.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IdConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Services\\IdConverter.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Services\\IdConverter.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Services\\IdConverter.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Services\\IdConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:26:59.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EtlService.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Services\\EtlService.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Services\\EtlService.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Services\\EtlService.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Services\\EtlService.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAIwHIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:25:43.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Program.cs",
+              "RelativeDocumentMoniker": "SAOC_Read_CSV\\Program.cs",
+              "ToolTip": "C:\\Users\\Jeremy Santiago\\Documents\\ITLA\\5to Cuatrimestre\\Electiva I\\Codigo Fuente\\SAOC---Sistema-de-Analisis-de-Opiniones-de-Clientes\\SAOC_Read_CSV\\SAOC_Read_CSV\\Program.cs",
+              "RelativeToolTip": "SAOC_Read_CSV\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:25:20.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

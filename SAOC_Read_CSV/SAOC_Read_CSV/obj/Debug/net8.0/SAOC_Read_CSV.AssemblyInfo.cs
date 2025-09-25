@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SAOC_Read_CSV")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98aaeeb1febffacc2a09c8244a9f02de1bfeb726")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab1721e064720b4ed539521228c59e487cddad96")]
 [assembly: System.Reflection.AssemblyProductAttribute("SAOC_Read_CSV")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SAOC_Read_CSV")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

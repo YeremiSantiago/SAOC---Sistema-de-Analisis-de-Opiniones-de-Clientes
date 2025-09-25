@@ -8,16 +8,22 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Class\**" />
+    <Compile Remove="Data\**" />
+    <Compile Remove="Utils\**" />
+    <EmbeddedResource Remove="Class\**" />
+    <EmbeddedResource Remove="Data\**" />
+    <EmbeddedResource Remove="Utils\**" />
+    <None Remove="Class\**" />
+    <None Remove="Data\**" />
+    <None Remove="Utils\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="CsvHelper" Version="33.1.0" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="5.1.6" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.9" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.9" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Class\" />
-    <Folder Include="Data\" />
-    <Folder Include="Utils\" />
   </ItemGroup>
 
 </Project>

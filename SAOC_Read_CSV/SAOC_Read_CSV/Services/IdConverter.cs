@@ -12,10 +12,7 @@ namespace SAOC_Read_CSV.Services
         // Regex estática para validación de formato de Email
         private static readonly Regex EmailRegex = new Regex(@"^[^@\s]+@[^@\s]+\.[^@\s]+$", RegexOptions.Compiled);
 
-        /// <summary>
-        /// Convierte un ID alfanumérico (ej: P016, C007) a su valor INT.
-        /// Retorna null si es nulo, vacío o si la parte numérica no es válida.
-        /// </summary>
+        
         public static int? ToIntKey(string rawId)
         {
             if (string.IsNullOrEmpty(rawId)) return null;

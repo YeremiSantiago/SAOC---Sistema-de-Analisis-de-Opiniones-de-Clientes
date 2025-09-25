@@ -1,5 +1,5 @@
-﻿// Archivo: Services/EtlService.cs
- // Asegúrate de tener este 'using' si los modelos están en otro namespace
+﻿
+
 using CsvHelper;
 using Microsoft.Data.SqlClient;
 using SAOC_Read_CSV.Models;
@@ -46,9 +46,9 @@ public class EtlService
         }
     }
 
-    // ----------------------------------------------------
+ 
     // FASE 1: CARGA DE DATOS MAESTROS (Implementación Completa)
-    // ----------------------------------------------------
+   
 
     public void LoadMasterData()
     {
@@ -112,9 +112,9 @@ public class EtlService
         Console.WriteLine($"-> Catálogos cargados. {_productIds.Count} Productos y {_clientIds.Count} Clientes válidos en memoria.");
     }
 
-    // ----------------------------------------------------
+    
     // FASE 2: CARGA Y TRANSFORMACIÓN DE OPINIONES (Implementación Completa)
-    // ----------------------------------------------------
+   
 
     public void LoadOpinionData()
     {
@@ -146,7 +146,7 @@ public class EtlService
 
             // L: Carga (ADO.NET)
             var prms = new List<SqlParameter> {
-            // CAMBIO: Usar idComment.Value (INT) en lugar de c.IdComment (STRING)
+            
             new SqlParameter("@IdC", idComment.Value),
             new SqlParameter("@IdCl", idCliente.HasValue ? (object)idCliente.Value : DBNull.Value),
             new SqlParameter("@IdP", idProducto.Value),
@@ -167,7 +167,7 @@ public class EtlService
 
         foreach (var r in reviews)
         {
-            // 1. NUEVA CONVERSIÓN CRÍTICA: Convertir IdReview (Ej: "W0190" -> 190)
+            
             int? idReview = IdConverter.ToIntKey(r.IdReview);
             if (!idReview.HasValue) continue; // Si falla la conversión (ej: ID nulo), descartar.
 
@@ -182,7 +182,7 @@ public class EtlService
 
             // L: Carga (ADO.NET)
             var prms = new List<SqlParameter> {
-            // CAMBIO: Usar idReview.Value (INT) en lugar de r.IdReview (STRING)
+            
             new SqlParameter("@IdR", idReview.Value),
             new SqlParameter("@IdCl", idCliente.HasValue ? (object)idCliente.Value : DBNull.Value),
             new SqlParameter("@IdP", idProducto.Value),
@@ -235,13 +235,13 @@ public class EtlService
         }
     }
 
-    // ----------------------------------------------------
+    
     // FASE 3: AUDITORÍA Y VERIFICACIÓN (Funciones de la auditoría)
-    // ----------------------------------------------------
+   
 
     public void GenerateLoadReport()
     {
-        // Implementación de la función (sin cambios respecto al ejemplo anterior)
+        
         Console.WriteLine("\n*** REPORTE DE CONTEO Y AUDITORÍA DE CARGA ***");
         foreach (var kvp in _loadMetrics)
         {
@@ -254,7 +254,7 @@ public class EtlService
 
     public void VerifyIntegrityTest()
     {
-        // Implementación de la función (sin cambios respecto al ejemplo anterior)
+        
         Console.WriteLine("\n*** PRUEBA DE INTEGRIDAD DE CLAVES FORÁNEAS (INT) ***");
 
         string sql = @"
